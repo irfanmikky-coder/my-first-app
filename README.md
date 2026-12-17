@@ -1,16 +1,65 @@
-# React + Vite
+# My First React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React application created while learning modern frontend development. The current version renders a simple greeting and provides a minimal starting point for experimenting with components, JSX, and Vite.
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- JavaScript (ES modules)
+- Vite 8
+- ESLint
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- Node.js (use a current supported LTS release)
+- npm
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Install and run
+
+```bash
+git clone https://github.com/irfanmikky-coder/my-first-app.git
+cd my-first-app
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite in your terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create the production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Project structure
+
+```text
+my-first-app/
+├── index.html
+├── package.json
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+└── vite.config.js
+```
+
+## Current scope
+
+The app is intentionally minimal: it currently displays a greeting from the main React component. It does not yet include routing, a backend, authentication, or persistent data.
+
+## Learning roadmap
+
+- Build reusable React components
+- Practise props, state, and event handling
+- Add responsive styling and accessibility
+- Add tests as the application grows
+
+---
+
+Maintained by [Irfan](https://github.com/irfanmikky-coder).
